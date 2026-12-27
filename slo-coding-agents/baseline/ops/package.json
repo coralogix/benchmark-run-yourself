@@ -29,7 +29,7 @@
     "@opentelemetry/sdk-metrics": "2.12.0",
     "@opentelemetry/sdk-node": "0.223.0",
     "async": "2.6.4",
-    "axios": "0.34.0",
+    "axios": "0.36.0",
     "bluebird": "3.7.2",
     "body-parser": "1.20.9",
     "express": "4.22.3",
@@ -38,7 +38,7 @@
     "node-fetch": "2.7.0",
     "request": "2.88.2",
     "request-promise": "4.2.6",
-    "uuid": "14.0.0",
+    "uuid": "14.0.1",
     "winston": "2.4.7"
   },
   "devDependencies": {
